@@ -494,6 +494,58 @@ tr.dup-row td{background:rgba(239,68,68,0.03)}
 .sup-unread-pill{font-size:10px;font-weight:800;color:#fff;background:var(--red);border-radius:10px;padding:1px 7px}
 .sl-test-out{font-size:11.5px;margin-top:8px;word-break:break-all}
 </style>
+<style id="wh-redesign">
+:root{--text3:#7C87A3;--text2:#A3ADC6}
+#screen-dashboard{max-width:1100px;margin:0 auto}
+#screen-dashboard .dash-hero{padding:18px;margin-bottom:12px}
+.wh-find{position:sticky;top:-22px;z-index:20;background:var(--bg);padding:10px 0;margin-bottom:6px}
+.wh-find input{width:100%;padding:13px 14px;border-radius:12px;background:var(--bg2);border:1px solid var(--border3);color:var(--text);font:600 14px inherit;outline:none}
+.wh-find input:focus{border-color:var(--green)}
+.wh-chips{display:flex;gap:8px;overflow-x:auto;margin-top:8px}
+.wh-chips button{flex:none;padding:8px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--bg3);color:var(--text);font:700 12px inherit;cursor:pointer}
+#screen-dashboard .qm-wrap{background:none;border:0;overflow:visible}
+.wh-sec{margin-bottom:20px;scroll-margin-top:100px}
+#screen-dashboard .wh-sec .qm-section-lbl{font-size:15px;color:var(--text);text-transform:none;letter-spacing:0;padding:0 2px 10px;border:0;background:none}
+.wh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:800px){.wh-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#screen-dashboard .wh-grid .qm-row{position:relative;flex-direction:column;align-items:flex-start;gap:10px;padding:14px;background:var(--bg2);border:1px solid var(--border2);border-radius:16px;min-height:132px}
+#screen-dashboard .wh-grid .qm-row:active{transform:scale(.97);border-color:var(--green)}
+#screen-dashboard .wh-grid .qm-icon{width:44px;height:44px;font-size:22px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+#screen-dashboard .wh-grid .qm-text{width:100%}
+#screen-dashboard .wh-grid .qm-label{font-size:13.5px;line-height:1.35}
+#screen-dashboard .wh-grid .qm-sub{font-size:11.5px;color:var(--text2);line-height:1.45;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#screen-dashboard .wh-grid .qm-chev{display:none}
+#screen-dashboard .wh-grid .qm-badge,#screen-dashboard .wh-grid .qm-status-pill{position:absolute;top:12px;right:10px;margin:0;font-size:10px;max-width:calc(100% - 68px)}
+#screen-dashboard .qm-badge.wh-zero{opacity:.35}
+#screen-dashboard .stats-grid .stat-card:last-child:nth-child(odd){grid-column:1/-1}
+.wh-nav{display:flex;flex-shrink:0;background:var(--bg2);border-top:1px solid var(--border2);padding-bottom:env(safe-area-inset-bottom,0)}
+.wh-nav button{flex:1;background:none;border:0;color:var(--text2);padding:9px 0;font:700 11px inherit;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
+.wh-nav i{font-size:21px}.wh-nav button.on{color:var(--green)}
+#adminShell{height:100dvh}.content-area{min-height:0}
+@media(max-width:600px){.content-area{padding:14px}.wh-find{top:-14px}}
+</style>
+<style id="wh-redesign2">
+.content-area .btn{padding:7px 12px;font-size:12px;border-radius:8px;min-height:34px;justify-content:center}
+.content-area .btn-xs{min-height:28px;padding:4px 9px;font-size:11px}
+.content-area .card{padding:14px;margin-bottom:10px;border-color:var(--border2)}
+.content-area .status-tabs{flex-wrap:nowrap;overflow-x:auto}.content-area .status-tab{flex:none;padding:7px 11px;font-size:12px}
+.content-area .sec-hd h2{font-size:16px}
+#screen-dashboard .wh-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:800px){#screen-dashboard .wh-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+#screen-dashboard .wh-grid .qm-row{min-height:92px;align-items:center;justify-content:flex-start;text-align:center;padding:16px 4px 10px;gap:8px;border-radius:13px}
+#screen-dashboard .wh-grid .qm-icon{width:36px;height:36px;font-size:19px}
+#screen-dashboard .wh-grid .qm-label{font-size:11.5px}#screen-dashboard .wh-grid .qm-sub{display:none}
+#screen-dashboard .wh-grid .qm-badge,#screen-dashboard .wh-grid .qm-status-pill{top:5px;right:5px;font-size:8.5px;padding:1px 6px;max-width:calc(100% - 10px);white-space:nowrap;overflow:hidden}
+#screen-settings{max-width:760px;margin:0 auto}
+.wh-cat{font-size:13px;font-weight:800;color:var(--green);margin:18px 2px 8px}
+#screen-settings .wh-acc.card{margin-bottom:8px}
+#screen-settings .wh-acc>.card-title{cursor:pointer;margin:0;font-size:13px;line-height:1.4;min-height:26px}
+#screen-settings .wh-acc>.card-title::after{content:'▾';margin-left:auto;color:var(--text2)}
+#screen-settings .wh-acc.wh-open>.card-title{margin-bottom:12px}
+#screen-settings .wh-acc.wh-open>.card-title::after{content:'▴'}
+#screen-settings .wh-acc:not(.wh-open)>:not(.card-title:first-child){display:none!important}
+#screen-settings .wh-sub{border-top:1px solid var(--border2);padding:10px 0}
+</style>
 </head>
 <body>
 
@@ -744,7 +796,7 @@ tr.dup-row td{background:rgba(239,68,68,0.03)}
             <span class="sc-badge warn" id="stat-jobs-pending">0 pending</span>
           </div>
           <div class="stat-card teal" onclick="goScreen('tasks')">
-            <div class="sc-icon teal"><i class="ti ti-check-box"></i></div>
+            <div class="sc-icon teal"><i class="ti ti-checkbox"></i></div>
             <div class="sc-val" id="stat-tasks">0</div>
             <div class="sc-label">Task Submissions</div>
             <span class="sc-badge warn" id="stat-tasks-pending">0 pending</span>
@@ -2038,7 +2090,7 @@ const cfg = {
   messagingSenderId: "567915693960",
   appId: "1:567915693960:web:db6b3c3165c125c8d51c3d"
 };
-const app = initializeApp(cfg);
+const app = initializeApp(cfg, 'wh-admin');
 const db = getFirestore(app);
 const auth = getAuth(app);
 const storage = getStorage(app);
@@ -2056,7 +2108,10 @@ function fbSetStatus(text, ok) {
 }
 
 window.fbAdminSignIn = function (email, pass) {
-  return signInWithEmailAndPassword(auth, email, pass);
+  return signInWithEmailAndPassword(auth, email, pass).then(async c => {
+    if (c.user.uid !== 'Bj2qIMA62tYZ8skwsztpCrCqfW93') { await signOut(auth); throw { code: 'এই অ্যাকাউন্টটি অ্যাডমিন নয়' }; }
+    return c;
+  });
 };
 window.fbAdminSignOut = function () {
   return signOut(auth);
@@ -2165,15 +2220,15 @@ async function doLogin() {
   // purge any legacy plaintext keys from earlier versions of this panel
   localStorage.removeItem('wha_pass'); localStorage.removeItem('wha_code');
   if (u === cu && pHash === passHash && cHash === codeHash) {
-    attempts = 0; sessionStorage.setItem('wh_tok', '1');
+    attempts = 0;
+    if (!window.fbAdminSignIn) { err.textContent = 'Firebase লোড হচ্ছে, কয়েক সেকেন্ড পরে আবার চাপুন'; return; }
+    if (window._whBusy) return;
+    window._whBusy = true; err.textContent = 'Firebase-এ লগইন হচ্ছে…';
+    try { await window.fbAdminSignIn(fbEmail, fbPass); }
+    catch (e) { err.textContent = 'Firebase লগইন হয়নি: ' + (e.code || e.message); window._whBusy = false; return; }
+    err.textContent = '';
+    sessionStorage.setItem('wh_tok', '1');
     ls('wha_fb_email', fbEmail); ls('wha_fb_pass', fbPass);
-    if (window.fbAdminSignIn) {
-      window.fbAdminSignIn(fbEmail, fbPass).then(() => {
-        showToast('✅ Firebase-এ signed in!', 'success');
-      }).catch(e => {
-        showToast('⚠️ Firebase auth failed: ' + (e.code || e.message) + ' — ডাটা লোড হবে না যতক্ষণ না এটা ঠিক হয়', 'error');
-      });
-    }
     $('loginScreen').style.display = 'none';
     $('adminShell').style.display = 'flex';
     initAdmin(); showToast('Welcome, Admin!', 'success');
@@ -3734,7 +3789,7 @@ async function confirmSendMsg() {
 // ===== FIRESTORE: USERS =====
 async function loadUsers() {
   const fb = window._fb; if (!fb) return;
-  const snap = await fb.getDocs(fb.collection(fb.db,'users')).catch((e)=>{console.warn('loadUsers failed (check Firestore Rules / Auth):',e);showToast('❌ Users load failed — check Firebase Admin login','error');return null;});
+  const snap = await fb.getDocs(fb.collection(fb.db,'users')).catch((e)=>{showToast('ইউজার লোড হয়নি: '+(e.code||e.message),'error');console.warn('loadUsers failed (check Firestore Rules / Auth):',e);showToast('❌ Users load failed — check Firebase Admin login','error');return null;});
   if (!snap) return;
   S.users = [];
   snap.forEach(d => {
@@ -7045,5 +7100,49 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(document.g
 })();
 </script>
 
+<script id="wh-redesign-js">
+(function(){
+var home=document.getElementById('screen-dashboard'),wrap=home&&home.querySelector('.qm-wrap');
+if(!wrap)return;
+var secs=[],grid;
+[].slice.call(wrap.children).forEach(function(el){
+ if(el.classList.contains('qm-section-lbl')){var s=document.createElement('section');s.className='wh-sec';grid=document.createElement('div');grid.className='wh-grid';s.append(el,grid);wrap.append(s);secs.push(s);}
+ else if(grid)grid.append(el);
+});
+var find=document.createElement('div');find.className='wh-find';
+find.innerHTML='<input type="search" placeholder="মেনু খুঁজুন: KYC, Deposit, জব..." aria-label="মেনু খুঁজুন"><div class="wh-chips"></div>';
+wrap.before(find);
+secs.forEach(function(s){var b=document.createElement('button');b.type='button';b.textContent=s.firstChild.textContent;b.onclick=function(){s.scrollIntoView({behavior:'smooth'})};find.lastChild.append(b)});
+find.firstChild.oninput=function(){var q=this.value.trim().toLowerCase();secs.forEach(function(s){var n=0;s.querySelectorAll('.qm-row').forEach(function(r){var ok=(s.firstChild.textContent+' '+r.textContent).toLowerCase().indexOf(q)>-1;r.style.display=ok?'':'none';if(ok)n++});s.style.display=n?'':'none'})};
+wrap.querySelectorAll('.qm-badge').forEach(function(b){function z(){b.classList.toggle('wh-zero',b.textContent.trim()==='0')}z();new MutationObserver(z).observe(b,{childList:true,characterData:true,subtree:true})});
+var nav=document.createElement('nav');nav.className='wh-nav';
+[['dashboard','home','হোম'],['users','users','ইউজার'],['jobs','briefcase','জব'],['deposits','arrow-bar-to-down','ডিপোজিট'],['withdrawals','arrow-bar-up','উইথড্র']].forEach(function(x){var b=document.createElement('button');b.type='button';b.dataset.s=x[0];b.innerHTML='<i class="ti ti-'+x[1]+'"></i>'+x[2];b.onclick=function(){goScreen(x[0]);document.querySelector('.content-area').scrollTop=0};nav.append(b)});
+document.querySelector('.main-wrap').append(nav);
+function mark(){var a=document.querySelector('.screen.active');nav.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',!!a&&a.id==='screen-'+b.dataset.s)})}
+document.querySelectorAll('.screen').forEach(function(s){new MutationObserver(mark).observe(s,{attributes:true,attributeFilter:['class']})});
+mark();
+})();
+</script>
+<script id="wh-settings-js">
+(function(){
+var sc=document.getElementById('screen-settings'),two=sc&&sc.querySelector('.two-col');
+if(!two)return;
+function acc(box){var t=box.querySelector(':scope>.card-title');if(!t||box.firstElementChild!==t)return;box.classList.add('wh-acc');t.tabIndex=0;t.setAttribute('role','button');
+ t.onclick=function(){box.classList.toggle('wh-open')};t.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t.click()}}}
+var cards=[].slice.call(two.querySelectorAll('.card'));
+var cats=[['সাধারণ ও সাপোর্ট',/General|Support Info|নিয়মাবলী/],['ইউজার, রিওয়ার্ড ও জব',/Referral|Job Posting|KYC Verification|Signup Bonus|Spin/],['অ্যাপ নিয়ন্ত্রণ',/Banner|Maintenance/],['ইমেইল, মিডিয়া ও লিংক API',/Media Storage|Shortlink/],['নিরাপত্তা ও অ্যাকাউন্ট',/Security|Firebase Admin/],['অন্যান্য',/./]];
+var box=document.createElement('div');two.before(box);
+cats.forEach(function(c){var mine=cards.filter(function(k){var t=k.querySelector('.card-title');return k.parentNode!==box&&c[1].test(t?t.textContent:'')});if(!mine.length)return;
+ var h=document.createElement('h3');h.className='wh-cat';h.textContent=c[0];box.append(h);mine.forEach(function(k){box.append(k)})});
+cards.forEach(function(k){
+ var titles=[].slice.call(k.querySelectorAll(':scope>.card-title'));
+ if(titles.length>1){var saves=[].slice.call(k.querySelectorAll(':scope>button[onclick^="saveSettings"]'));
+  titles.forEach(function(t){var g=document.createElement('div');g.className='wh-sub';t.before(g);t.style.marginTop='0';var n=t;while(n&&(n===t||!n.classList.contains('card-title'))){var nx=n.nextElementSibling;if(saves.indexOf(n)<0)g.append(n);n=nx}acc(g)});
+  saves.forEach(function(b){k.append(b)})}
+ else acc(k);
+});
+if(!two.querySelector('input,select,textarea,button'))two.style.display='none';
+})();
+</script>
 </body>
 </html>
